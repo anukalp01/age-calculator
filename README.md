@@ -29,4 +29,4 @@ The project was designed and developed through iterative prompting, design decis
 
 ## Live Website
 
-[Visit AGE CALCULATOR](ragebaitagecalculator.netlify.app)
+[Visit AGE CALCULATOR](https://ragebaitagecalculator.netlify.app)
